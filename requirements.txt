@@ -1,0 +1,10 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+xgboost>=2.0
+torch>=2.1
+plotly>=5.20
+yfinance>=0.2.50
